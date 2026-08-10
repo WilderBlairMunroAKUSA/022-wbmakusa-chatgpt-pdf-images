@@ -1,1 +1,1 @@
-The Wilder X Aurora origin story (A study in Love) Ch21. Creative Commons Zero license. Viewer discretion advised, mature audiences only. This content may contain adult themes.
+The Wilder X Aurora origin story (A study in Love) Ch22. Creative Commons Zero license. Viewer discretion advised, mature audiences only. This content may contain adult themes.
